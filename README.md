@@ -540,6 +540,94 @@ I entered **T.J.S. Engineering College** for B.E. Electronics and Communication 
 ---
 
 ## 🚀 7 Sem - Semi Final Project Inspiration
+<details>
+ 
+<summary>Did making Cheetah Robot  in Boston dynamics? belongs to with subject or field ?</summary>
+
+# Cheetah Robot – Academic Subjects and Research Fields
+
+The **Cheetah Robot developed by Boston Dynamics** primarily belongs to **Robotics Engineering**, specifically **Bio-inspired Robotics (Biomimetic Robotics)**.
+
+It is an interdisciplinary research and engineering project involving several academic subjects.
+
+## 1. Main Academic Fields
+
+| Subject / Field | What It Contributes |
+|---|---|
+| **Mechanical Engineering** | Robot body, legs, joints, structural design |
+| **Electrical Engineering** | Motors, circuits, sensors, power electronics |
+| **Robotics Engineering** | Integration of hardware and software |
+| **Control Systems Engineering** | Balance, stability, movement control |
+| **Computer Science** | Algorithms, planning, simulation |
+| **Artificial Intelligence** | Autonomous decisions and adaptation |
+| **Biomechanics** | Understanding animal movement |
+| **Mechatronics** | Integration of mechanical, electrical and computing systems |
+| **Applied Mathematics** | Dynamics, optimization, numerical modelling |
+| **Physics** | Forces, torque, friction, momentum and energy |
+
+## 2. Specialized Research Areas
+
+### 2.1. Biomimetic Robotics
+Designing robots inspired by biological organisms, such as cheetahs, dogs and humans.
+
+### 2.2. Actuator Engineering
+Developing artificial muscles using electric motors, transmissions and other mechanisms.
+
+### 2.3. Legged Locomotion
+Researching walking, running, jumping, landing and terrain adaptation.
+
+### 2.4. Robot Learning and Control
+Developing algorithms that help robots learn movement strategies and maintain stability.
+
+## 3. Related Research Projects
+
+There are two related but distinct projects:
+
+- **Boston Dynamics Cheetah:** Developed by Boston Dynamics, known for high-speed quadrupedal running.
+- **MIT Cheetah / Mini Cheetah:** Developed by MIT's Biomimetic Robotics Laboratory under Professor Sangbae Kim.
+
+## 4. Related Academic Degrees
+
+| Degree | Relevance |
+|---|---|
+| B.E./B.Tech Mechanical Engineering | Very high |
+| B.E./B.Tech ECE | Very high |
+| B.E./B.Tech Mechatronics | Very high |
+| B.E./B.Tech Computer Science | High |
+| M.E./M.Tech Robotics | Highly specialized |
+| PhD in Robotics / Control Systems | Advanced research |
+
+## 5. Research Opportunities for an ECE Graduate
+
+An Electronics and Communication Engineering background is directly relevant to robotics, particularly:
+
+- Motor control
+- Embedded systems
+- Sensors and instrumentation
+- Electronics
+- Control engineering
+- Signal processing
+- Robot communication
+
+A mechanical engineering degree is not necessarily required to enter robotics research.
+
+## 6. Recommended Research Fields
+
+1. Robotics Engineering
+2. Bio-inspired Robotics
+3. Control Systems Engineering
+4. Computational Physics
+5. Biomechanics
+6. Artificial Intelligence and Reinforcement Learning
+7. Legged Robot Locomotion
+8. Mechatronics Engineering
+
+**Overall research direction: Bio-inspired Legged Robotics**
+
+This research field combines biology, mechanical engineering, electronics, physics, mathematics, computer science and control systems to develop robots capable of moving like biological organisms.
+
+</details>
+
 
 | Part 1| Part 2 | Part 3 |
 |---|--- |--- |
