@@ -626,6 +626,127 @@ A mechanical engineering degree is not necessarily required to enter robotics re
 
 This research field combines biology, mechanical engineering, electronics, physics, mathematics, computer science and control systems to develop robots capable of moving like biological organisms.
 
+----
+
+# Investigation of Practical Engineering Education at T.J.S. Engineering College (2012–2016)
+
+## 1. Background
+
+During my B.E. Electronics and Communication Engineering (ECE) education at T.J.S. Engineering College, affiliated with Anna University, I experienced significant gaps in practical engineering education.
+
+Although the institution reportedly possessed engineering software, laboratory equipment and technical infrastructure, students did not necessarily receive meaningful access to these resources.
+
+One example was **CADENCE software**, which was reportedly purchased by the institution but was not made available for students to independently practise engineering design.
+
+## 2. Reported Educational Problems
+
+| Area | Expected Educational Provision | Reported Experience |
+|---|---|---|
+| Infrastructure | Purchase and installation of engineering software | Software reportedly purchased |
+| Accessibility | Students should receive access to software | Access was restricted |
+| Teaching | Students should receive practical instruction | Practical instruction was inadequate |
+| Independent practice | Students should perform their own designs | Students were not adequately permitted to practise |
+| Faculty access | Faculty should guide students using engineering tools | Faculty-only usage was reported |
+| Demonstrations | Demonstrations should support practical learning | Students could observe without sufficient independent practice |
+| Laboratory facilities | Students should use equipment for experiments | Meaningful laboratory access was inadequate |
+| Engineering competency | Students should independently design and test circuits | Expected practical competencies were not adequately developed |
+
+## 3. Missing Practical Engineering Education
+
+An ECE student should receive opportunities to develop the following competencies.
+
+### 3.1. Electronic Circuit Design
+- Electronic component selection.
+- Resistor, capacitor and inductor calculations.
+- Diode and transistor circuit design.
+- Operational amplifier circuits.
+- Analog and digital circuit design.
+- Circuit analysis and simulation.
+
+### 3.2. Engineering Software
+- CADENCE.
+- PSPICE.
+- Xilinx.
+- Electronic Design Automation (EDA) tools.
+- Circuit simulation and analysis.
+
+### 3.3. PCB Design and Manufacturing
+- Schematic capture.
+- Component footprint selection.
+- PCB layout design.
+- Electrical routing.
+- Design Rule Checks (DRC).
+- Gerber file generation.
+- PCB fabrication.
+- Soldering and assembly.
+- Testing and troubleshooting.
+
+### 3.4. Practical Laboratory Education
+- Independent circuit implementation.
+- Electrical measurements.
+- Oscilloscope usage.
+- Function generator usage.
+- Multimeter measurements.
+- Circuit debugging.
+- Hardware integration.
+- Engineering project development.
+
+## 4. The Difference Between Infrastructure and Actual Education
+
+A college purchasing engineering software does not automatically mean students receive engineering education using that software.
+
+There are four distinct requirements:
+
+1. **Infrastructure:** Purchase and installation of software and equipment.
+2. **Accessibility:** Providing students with meaningful access.
+3. **Teaching:** Providing proper instruction and practical supervision.
+4. **Competency:** Ensuring students have opportunities to independently design, implement, test and troubleshoot engineering systems.
+
+Failure at these stages can create a significant gap between academic qualifications and practical engineering capabilities.
+
+## 5. Evidence Classification
+
+To investigate this matter objectively, the available information should be separated into three categories.
+
+| Evidence category | Description |
+|---|---|
+| Documented evidence | Anna University curriculum, institutional reports and laboratory records |
+| Firsthand testimony | Student experiences regarding restricted software access, teaching and practical training |
+| Unverified claims | Whether similar restrictions affected all students, and whether the institution systematically failed to provide the prescribed education |
+
+Institutional claims about infrastructure should not automatically be treated as proof of effective educational delivery.
+
+Likewise, individual experiences should be investigated alongside institutional records before drawing conclusions about institutional responsibility.
+
+## 6. Central Educational Concern
+
+The fundamental concern is the difference between graduating with an engineering degree and actually receiving the education, practical experience and opportunities necessary to develop engineering competencies.
+
+An ECE graduate should have opportunities to independently:
+
+- Understand electronic components.
+- Design electronic circuits.
+- Simulate circuit behaviour.
+- Create PCB layouts.
+- Manufacture and assemble PCBs.
+- Test physical electronic systems.
+- Identify and correct engineering failures.
+- Develop functional engineering projects.
+
+These opportunities are essential for connecting theoretical knowledge with practical engineering.
+
+## 7. Conclusion
+
+The objective of this investigation is to establish three separate facts:
+
+1. What Anna University required students to learn.
+2. What T.J.S. Engineering College officially reported providing.
+3. What students actually experienced and received during their education.
+
+**Possessing infrastructure is not equivalent to providing access. Providing access is not equivalent to teaching. Teaching theory is not equivalent to developing practical engineering competency.**
+
+An engineering education should prepare students to apply their knowledge, design systems, solve real engineering problems and independently develop functional products.
+
 </details>
 
 
