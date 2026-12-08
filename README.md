@@ -4,6 +4,9 @@
 <details>
  <summary>Story 👤</summary>
 
+[![Engineer Work](https://img.shields.io/badge/GitHub-Engineer--Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/engineer-work) [![Book G](https://img.shields.io/badge/GitHub-Book--G-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/book-g) [![YouTube Playlist](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLFGpggfXCb59zKhrmNkeg4cyYJbPm376r&si=gFUch1ODFW9YneVQ) [![Google Sheets](https://img.shields.io/badge/Google-Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/e/2PACX-1vTNRg4Puo7QCFcm4ZXVF1dnX4qL6ofzOsO__GwuHJr-yke0QUXZtI51cr9Mt8Ui7QSoKTzOlr_SuB-G/pubhtml?gid=1898283119&single=true)
+
+
 | English |Tamil| Malayalam |
 | --- | ---  | --- |
 | [![Watch the video](https://img.youtube.com/vi/NKSw_G3mC-U/hqdefault.jpg)](https://youtu.be/NKSw_G3mC-U?si=w3hlEApNNeXr-D7e) | [![Watch the video](https://img.youtube.com/vi/82SBUfMKw84/hqdefault.jpg)](https://youtu.be/82SBUfMKw84?si=EtK0LHokcRTcyag1) |  [![Watch the video](https://img.youtube.com/vi/7kVB1lSbUJc/hqdefault.jpg)](https://youtu.be/7kVB1lSbUJc?si=gNJLUdV1d2YsjEOV) |
