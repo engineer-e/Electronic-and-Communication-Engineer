@@ -541,6 +541,10 @@ I entered **T.J.S. Engineering College** for B.E. Electronics and Communication 
 
 ## 🚀 7 Sem - Semi Final Project Inspiration
 
+| Part 1| Part 2 | Part 3 |
+|---|--- |--- |
+| [![Watch the video](https://img.youtube.com/vi/xy8yFclpC9E/maxresdefault.jpg)](https://youtu.be/xy8yFclpC9E?si=QhKlWWxcDIxsQQFq) | [![Watch the video](https://img.youtube.com/vi/lF6ryktrht0/maxresdefault.jpg)](https://youtu.be/lF6ryktrht0?si=Y4H1YxPPG7jGIJ2Q) | [![Watch the video](https://img.youtube.com/vi/W4TkA5P5Qes/maxresdefault.jpg)](https://youtu.be/W4TkA5P5Qes?si=tLJhNlQl3GsaZvuv) |
+
 🤖 Although this achievement was demonstrated over **13 years ago** by **Boston Dynamics**, it remains a major inspiration in the field of robotics. 🐆 Their **Cheetah Robot**, capable of running at **28.3 mph (45.5 km/h)**, showcased remarkable speed, balance, and agility. ⚡
 
 💡 Watching this project inspired me to explore **bio-inspired robotics** and understand the technologies behind high-speed quadruped robots. 🎯 My goal is to apply these concepts and develop my own robotics project while learning about robot locomotion, control systems, and mechanical design.
