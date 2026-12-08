@@ -777,6 +777,10 @@ An engineering education should prepare students to apply their knowledge, desig
 
 # Before Doing the Project, required CAD & ECAD & PCB board design.
 
+### 💰 I wasn't born into a wealthy family. Throughout my school, college, and even professional career, I haven't had the financial resources to afford high-cost CAD and ECAD tools such as SolidWorks, Cadence, ANSYS, Altium, etc.
+
+### 💻 Therefore, I've been learning and developing my skills using free and open-source software. 📚🛠️
+
 1. [CAD Software Tutorial](https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/)
 
 | Mini Servo Motor | [3D Model](https://cad.onshape.com/documents/af62402e322e9f47ed1795bd/w/d58fb8a162c59f1250e7e6b5/e/8af71db62fa9dee2395a542b)  | LTSpice  | KiCad | 
