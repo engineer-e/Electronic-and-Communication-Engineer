@@ -1,3 +1,6 @@
+- 🏫 I spent 15 years studying in the same school. If love or attraction towards the opposite gender never developed during those years, how can I suddenly expect to find it in college, the workplace, or somewhere else? ❤️‍🩹 In a world driven by 💰 money, 🏆 talent, status, and endless competition, where is the place for genuine love, trust, and emotional connection? 💔 Today, marriage often seems more like a financial transaction involving 💍 money, 💵 dowry, and wealth than a union built on genuine love, mutual respect, and understanding. Is true love becoming a forgotten dream? 🥀
+  
+
 # [10th std - Don Bosco Matriculation Higher Secondary School - Erukkanchery](http://dberukkancheryfsm.org/)
 
 I completed my Secondary School Leaving Certificate (10th standard) at Don Bosco Matriculation Higher Secondary School, securing 443/500 marks (88.6%). My subject-wise performance includes Tamil (87), English (84), Mathematics (90), Science (92), and Computer Science (90), demonstrating consistent academic strength across core subjects.
