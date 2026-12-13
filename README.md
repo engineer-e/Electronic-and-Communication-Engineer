@@ -1,5 +1,6 @@
 # 🏫 I spent 15 years studying in the same school. If love or attraction towards the opposite gender never developed during those years, how can I suddenly expect to find it in college, the workplace, or somewhere else? ❤️‍🩹 In a world driven by 💰 money, 🏆 talent, status, and endless competition, where is the place for genuine love, trust, and emotional connection? 💔 Today, marriage often seems more like a financial transaction involving 💍 money, 💵 dowry, and wealth than a union built on genuine love, mutual respect, and understanding. Is true love becoming a forgotten dream? 🥀
   
+[![Watch the video](https://img.youtube.com/vi/CbGYTPrP4SE/maxresdefault.jpg)](https://youtu.be/CbGYTPrP4SE?si=nBrMWyD4UOI_WF6R)
 
 # [10th std - Don Bosco Matriculation Higher Secondary School - Erukkanchery](http://dberukkancheryfsm.org/)
 
