@@ -1,5 +1,11 @@
 # ✨ Simple Report Idea – Focus on a Single Topic or Course 📚🎯
 
+
+| English | Tamil |
+|---|---|
+| | [![Watch the video](https://img.youtube.com/vi/CxAftr63loM/hqdefault.jpg)](https://youtu.be/CxAftr63loM)|
+
+
 # Report: Classical Mechanics Books for Real-World Solid Device Simulation
 
 **Date:** 15 December 2026  
