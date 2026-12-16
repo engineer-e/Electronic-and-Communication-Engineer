@@ -5,6 +5,7 @@
 |---|---|
 | [![Watch the video](https://img.youtube.com/vi/Y5uwU5LjhjU/hqdefault.jpg)](https://youtu.be/Y5uwU5LjhjU) | [![Watch the video](https://img.youtube.com/vi/CxAftr63loM/hqdefault.jpg)](https://youtu.be/CxAftr63loM)|
 
+[![Watch the video](https://img.youtube.com/vi/FaxbxdI64UM/maxresdefault.jpg)](https://youtu.be/FaxbxdI64UM?si=b2M9Al2pQnc_cWCG)
 
 # Report: Classical Mechanics Books for Real-World Solid Device Simulation
 
